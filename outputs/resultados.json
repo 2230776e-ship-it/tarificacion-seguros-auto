@@ -1,0 +1,124 @@
+{
+  "global": {
+    "polizas": 2500,
+    "siniestros": 396,
+    "monto_total": 16971392.21,
+    "frecuencia": 0.1584,
+    "severidad": 42857.05,
+    "prima_pura": 6788.56,
+    "prima_comercial": 10667.73
+  },
+  "segmentos": {
+    "zona": {
+      "rural": {
+        "polizas": 489,
+        "siniestros": 39,
+        "monto_total": 1756002.81,
+        "frecuencia": 0.0798,
+        "severidad": 45025.71,
+        "prima_pura": 3591.01,
+        "prima_comercial": 5643.01,
+        "relatividad": 0.529
+      },
+      "suburbana": {
+        "polizas": 779,
+        "siniestros": 125,
+        "monto_total": 4469646.7,
+        "frecuencia": 0.1605,
+        "severidad": 35757.17,
+        "prima_pura": 5737.67,
+        "prima_comercial": 9016.34,
+        "relatividad": 0.8452
+      },
+      "urbana": {
+        "polizas": 1232,
+        "siniestros": 232,
+        "monto_total": 10745742.7,
+        "frecuencia": 0.1883,
+        "severidad": 46317.86,
+        "prima_pura": 8722.19,
+        "prima_comercial": 13706.3,
+        "relatividad": 1.2848
+      }
+    },
+    "grupo_edad": {
+      "18-24": {
+        "polizas": 272,
+        "siniestros": 63,
+        "monto_total": 2825157.99,
+        "frecuencia": 0.2316,
+        "severidad": 44843.78,
+        "prima_pura": 10386.61,
+        "prima_comercial": 16321.82,
+        "relatividad": 1.53
+      },
+      "25-34": {
+        "polizas": 518,
+        "siniestros": 78,
+        "monto_total": 3196027.14,
+        "frecuencia": 0.1506,
+        "severidad": 40974.71,
+        "prima_pura": 6169.94,
+        "prima_comercial": 9695.61,
+        "relatividad": 0.9089
+      },
+      "35-49": {
+        "polizas": 1094,
+        "siniestros": 160,
+        "monto_total": 7175420.64,
+        "frecuencia": 0.1463,
+        "severidad": 44846.38,
+        "prima_pura": 6558.89,
+        "prima_comercial": 10306.82,
+        "relatividad": 0.9662
+      },
+      "50-64": {
+        "polizas": 543,
+        "siniestros": 81,
+        "monto_total": 3059053.98,
+        "frecuencia": 0.1492,
+        "severidad": 37766.1,
+        "prima_pura": 5633.62,
+        "prima_comercial": 8852.83,
+        "relatividad": 0.8299
+      },
+      "65+": {
+        "polizas": 73,
+        "siniestros": 14,
+        "monto_total": 715732.46,
+        "frecuencia": 0.1918,
+        "severidad": 51123.75,
+        "prima_pura": 9804.55,
+        "prima_comercial": 15407.16,
+        "relatividad": 1.4443
+      }
+    },
+    "uso": {
+      "comercial": {
+        "polizas": 385,
+        "siniestros": 81,
+        "monto_total": 3578954.74,
+        "frecuencia": 0.2104,
+        "severidad": 44184.63,
+        "prima_pura": 9295.99,
+        "prima_comercial": 14607.98,
+        "relatividad": 1.3694
+      },
+      "particular": {
+        "polizas": 2115,
+        "siniestros": 315,
+        "monto_total": 13392437.47,
+        "frecuencia": 0.1489,
+        "severidad": 42515.67,
+        "prima_pura": 6332.12,
+        "prima_comercial": 9950.48,
+        "relatividad": 0.9328
+      }
+    }
+  },
+  "recargos": {
+    "gastos": 0.25,
+    "utilidad": 0.05,
+    "seguridad": 0.1
+  }
+}
